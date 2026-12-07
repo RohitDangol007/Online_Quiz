@@ -1,0 +1,32 @@
+/* student.css: login/register, quiz list, quiz runner, result, history */
+/* ---------- Quiz runner ---------- */
+
+.qlayout{display:grid;gap:16px}
+@media(min-width:960px){.qlayout{grid-template-columns:1fr 280px;align-items:start}.palette-card{position:sticky;top:calc(var(--nav-h) + 16px)}}
+.qhead{position:sticky;top:var(--nav-h);z-index:20;background:var(--bg);padding:10px 0 12px}
+.timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:1.25rem;padding:6px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--border)}
+.timer.low{background:var(--warn-soft);color:var(--warn);border-color:var(--warn)}
+.timer.crit{background:var(--bad-soft);color:var(--bad);border-color:var(--bad);animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.6}}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{font-size:clamp(1.1rem,2.6vw,1.4rem);font-weight:700;margin-bottom:16px;padding:0}
+.opt{display:flex;align-items:center;gap:12px;min-height:54px;padding:12px 16px;margin-bottom:10px;border:1.5px solid var(--border);border-radius:12px;cursor:pointer;background:var(--surface);transition:border-color .15s,background .15s}
+.opt:hover{border-color:var(--primary)}
+.opt input{width:20px;height:20px;accent-color:var(--primary);flex:none}
+.opt:has(input:checked){border-color:var(--primary);background:var(--primary-soft)}
+.opt kbd{margin-left:auto;font:inherit;font-size:.75rem;color:var(--muted);border:1px solid var(--border);border-radius:6px;padding:0 6px}
+@media(max-width:700px){.opt kbd{display:none}}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:8px}
+.pal button{height:44px;border-radius:10px;border:1.5px solid var(--border);background:var(--surface);color:var(--text);font:inherit;font-weight:700;cursor:pointer}
+.pal button.done{background:var(--primary-soft);border-color:var(--primary);color:var(--primary)}
+.pal button[aria-current="true"]{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
+.qnav{display:flex;gap:10px;justify-content:space-between;margin-top:18px}
+.qnav .btn{flex:1}@media(min-width:600px){.qnav .btn{flex:none;min-width:130px}}
+
+/* ---------- Result ---------- */
+
+.ring{--p:0;width:160px;height:160px;border-radius:50%;margin:8px auto 14px;display:grid;place-items:center;background:conic-gradient(var(--primary) calc(var(--p)*1%),var(--surface-2) 0)}
+.ring>div{width:124px;height:124px;border-radius:50%;background:var(--surface);display:grid;place-items:center;font-size:2rem;font-weight:800}
+.rev{padding:16px 18px;margin-top:12px;border-left:5px solid var(--border)}
+.rev.ok{border-left-color:var(--ok)}.rev.bad{border-left-color:var(--bad)}
+

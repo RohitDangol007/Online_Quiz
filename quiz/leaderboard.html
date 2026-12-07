@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="QuizBlitz: timed quizzes, instant results, leaderboard and performance history.">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Leaderboard · QuizBlitz</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%A1%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/base.css">
+  <script>try{var t=localStorage.getItem('quizblitz.theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body data-page="leaderboard" data-root="">
+  <a class="skip" href="#app">Skip to content</a>
+  <header class="nav">
+    <div class="nav-in">
+      <a class="brand" href="index.html" aria-label="QuizBlitz home"><span aria-hidden="true">⚡</span>QuizBlitz</a>
+      <nav class="menu" id="menu" aria-label="Main"></nav>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">🌙</button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </div>
+  </header>
+  <main id="app" tabindex="-1">
+    <div class="page-head"><h2>🏆 Leaderboard</h2>
+      <div><label class="sr-only" for="lbq">Quiz</label><select id="lbq" style="min-width:220px"><option value="0">All quizzes (best score per quiz)</option></select></div></div>
+    <div class="card tw" id="board"></div>
+    <p class="mu sm" style="margin-top:12px">Points are the sum of each student's best score per quiz.</p>
+  </main>
+  <footer class="footer">Unlocking knowledge at the speed of thought</footer>
+  <noscript><p class="empty">QuizBlitz needs JavaScript turned on.</p></noscript>
+  <script src="js/core/seed.js"></script>
+  <script src="js/core/db.js"></script>
+  <script src="js/core/ui.js"></script>
+  <script src="js/public/leaderboard.js"></script>
+</body>
+</html>

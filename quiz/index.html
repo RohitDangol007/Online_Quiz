@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="QuizBlitz: timed quizzes, instant results, leaderboard and performance history.">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Online Quiz System · QuizBlitz</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%A1%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/home.css">
+  <script>try{var t=localStorage.getItem('quizblitz.theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body data-page="home" data-root="">
+  <a class="skip" href="#app">Skip to content</a>
+  <header class="nav">
+    <div class="nav-in">
+      <a class="brand" href="index.html" aria-label="QuizBlitz home"><span aria-hidden="true">⚡</span>QuizBlitz</a>
+      <nav class="menu" id="menu" aria-label="Main"></nav>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">🌙</button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </div>
+  </header>
+  <main id="app" tabindex="-1">
+    <section class="hero">
+      <h1>Test yourself. Beat the clock. Top the board.</h1>
+      <p class="mu">A fast, friendly quiz system with timed tests, instant feedback and a live leaderboard.</p>
+      <div class="row c" id="cta"><a class="btn" href="student/register.html">Student sign up</a><a class="btn o" href="student/login.html">Student login</a><a class="btn o" href="admin/login.html">Admin login</a></div>
+      <div class="stat-strip"><div><b id="nQuizzes">0</b><span class="mu">Quizzes</span></div><div><b id="nQuestions">0</b><span class="mu">Questions</span></div><div><b id="nStudents">0</b><span class="mu">Students</span></div></div>
+    </section>
+    <div class="grid">
+      <div class="card feat"><div class="ico" aria-hidden="true">⏱️</div><h3>Countdown timer</h3><p class="mu">The quiz locks and submits itself when time runs out.</p></div>
+      <div class="card feat"><div class="ico" aria-hidden="true">📊</div><h3>Instant results</h3><p class="mu">Score, time taken and a full answer review.</p></div>
+      <div class="card feat"><div class="ico" aria-hidden="true">🏆</div><h3>Leaderboard</h3><p class="mu">Ranked by best score per quiz.</p></div>
+      <div class="card feat"><div class="ico" aria-hidden="true">📈</div><h3>Performance history</h3><p class="mu">Every attempt is stored and charted.</p></div>
+      <div class="card feat"><div class="ico" aria-hidden="true">🛠️</div><h3>Admin dashboard</h3><p class="mu">Add, edit and delete categories, quizzes and questions.</p></div>
+      <div class="card feat"><div class="ico" aria-hidden="true">📱</div><h3>Responsive + dark mode</h3><p class="mu">Comfortable on phones, tablets and desktops.</p></div>
+    </div>
+  </main>
+  <footer class="footer">Unlocking knowledge at the speed of thought</footer>
+  <noscript><p class="empty">QuizBlitz needs JavaScript turned on.</p></noscript>
+  <script src="js/core/seed.js"></script>
+  <script src="js/core/db.js"></script>
+  <script src="js/core/ui.js"></script>
+  <script src="js/public/home.js"></script>
+</body>
+</html>
